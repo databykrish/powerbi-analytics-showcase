@@ -1,0 +1,4 @@
+channel,billing_efficiency_pct,avg_turnaround_days,pending_share_pct
+Channel 1,89.8,4.3,48
+Channel 2,87.9,4.6,31
+Channel 3,86.1,4.9,21
