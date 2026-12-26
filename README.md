@@ -27,3 +27,15 @@ ETL/ELT · data quality · reconciliation · KPI design · data storytelling
 ## Author
 Krisha Gaonkar — Data Analyst, Mumbai
 LinkedIn: linkedin.com/in/krishagaonkar · GitHub: github.com/databykrish
+
+## Dashboard screenshots (real report layout, dummy data)
+![Main dashboard](screenshots/main-dashboard-dummy-data.png)
+![Competitive intelligence executive overview](screenshots/competitive-intelligence-executive-overview-dummy.png)
+![Billing efficiency performance table](screenshots/billing-efficiency-performance-table-dummy.png)
+![9-box analysis](screenshots/9-box-analysis-dummy-data.png)
+![Branch drill-through](screenshots/branch-drillthrough-dummy-data.png)
+
+## Dashboard screenshots (synthetic data)
+![Sales overview](screenshots/sales-overview-dashboard.png)
+![Competitive intelligence](screenshots/competitive-intelligence-dashboard.png)
+![Billing efficiency](screenshots/billing-efficiency-dashboard.png)
